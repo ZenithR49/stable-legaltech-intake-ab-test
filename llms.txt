@@ -1,0 +1,19 @@
+# stable-legaltech-intake-ab-test
+
+> A typed Python legal-tech intake split with stable user bucketing and migration rollback.
+
+## What this repository proves
+
+User outcome: A compact typed matter workflow that keeps an experiment bucket tied to the same user.
+Use case: legal-tech experiment migration
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `os.environ["INFRAI_API_KEY"]`
+
+Infrai capabilities used: auth.user.get, flags.get_value
+Runnable entry points: see README.md
+Verification sources: `tests/test_legal_intake.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
